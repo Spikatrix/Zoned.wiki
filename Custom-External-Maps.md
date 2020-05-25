@@ -36,7 +36,7 @@ The `.map` file must contain lines depicting the row count of the map, the col c
 3. The third and fourth lines are the start position names for the start locations specified in the map grid. These are optional, but recommended so that players can easily and quickly select the right start location to start from. It must be of the format: `<start position character>: <start position name>`
 4. The lines after this are the actual map grid. It must be of the dimensions specified in the row count and col count values given in the first and second lines and must contain at least one start position. Here, a `.` signifies an empty cell, a `#` signifies a wall and `A` to `Z` signifies start locations.
 
-The line order doesn't really matter (except for the map grid) but it's better to use this format to avoid confusion.
+The line order doesn't really matter (except for the map grid) but it's better to use this format to avoid confusion. It is important to note that **empty locations in the map grid must be accessible by all players**. Otherwise, it will result in certain matches that won't end because the game sees uncaptured cells and waits until they are filled which is impossible as they are inaccessible.
 
 ## The `.png` file
 
@@ -58,3 +58,7 @@ Next, open the game, select the splitscreen game mode and you should be seeing t
 
 Click [here](https://cdn.discordapp.com/attachments/714106917663801386/714124502161686628/Bolt_map.zip) if you'd like to download the zip file containing the `.map` and `.png` files for the "Bolt" map.
 
+## Future changes and updates
+
+ * Custom external maps are available only in splitscreen multiplayer mode in the current version. Support for them in the local multiplayer mode is planned in a future update.
+ * An in-game map editor is planned in a future release so that it's easier to create and edit map files.
