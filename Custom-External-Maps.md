@@ -60,4 +60,4 @@ Click [here](https://cdn.discordapp.com/attachments/714106917663801386/714124502
 
 <hr>
 
-Notice an issue in this page? Don't understand something? Need help? Let me know [via email](mailto:cg.devworks@gmail.com) or in [Discord](https://discord.gg/MFBkvqw)
+Notice an issue in this page? Don't understand something? Need help? Let me know [via email](mailto:cg.devworks@gmail.com) or via [Discord](https://discord.gg/MFBkvqw)
