@@ -54,7 +54,7 @@ Once you have the `.map` and optionally, the `.png` files ready, put them in the
 
 Next, open the game, select the splitscreen game mode and you should be seeing the external map in the map selector there. The game will output the scan and parse information in the standard output stream when you enter this screen. So you can check it to see if it successfully scanned and parsed all custom external maps.
 
-## A sample custom external map: Bolt
+## Sample custom external map: Bolt
 
 Click [here](https://cdn.discordapp.com/attachments/714106917663801386/714124502161686628/Bolt_map.zip) if you'd like to download the zip file containing the `.map` and `.png` files for the "Bolt" map.
 
