@@ -34,7 +34,7 @@ The `.map` file must contain lines depicting the row count of the map, the col c
 1. The first line depicts the row count of the map grid. It must be of the format `Row Count: <row count>`
 2. The second line depicts the column count of the map grid. It must be of the format `Col Count: <col count>`
 3. The third and fourth lines are the start position names for the start locations specified in the map grid. These are optional, but recommended so that players can easily and quickly select the right start location to start from. It must be of the format: `<start position character>: <start position name>`
-4. The lines after this are the actual map grid. It must be of the dimensions specified in the row count and col count values given in the first and second lines and must contain at least one start position. Here, a `.` signifies an empty cell, a `#` signifies a wall and `A` to `Z` signifies start locations.
+4. The lines after this are the actual map grid. It must be of the dimensions specified in the row count and col count values given in the first and second lines and must contain at least one start position. Here, a `.` signifies an empty cell, a `#` signifies a wall and `A` to `Z` signifies start locations in order.
 
 The line order doesn't really matter (except for the map grid) but it's better to use this format to avoid confusion. It is important to note that **empty locations in the map grid must be accessible by all players**. Otherwise, it will result in certain matches that won't end because the game sees uncaptured cells and waits until they are filled which is impossible as they are inaccessible.
 
