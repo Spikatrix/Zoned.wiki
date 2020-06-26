@@ -58,7 +58,7 @@ Next, open the game, select the splitscreen game mode and you should be seeing t
 
 Click [here](https://cdn.discordapp.com/attachments/714106917663801386/714124502161686628/Bolt_map.zip) if you'd like to download the zip file containing the `.map` and `.png` files for the "Bolt" map.
 
-Additionally, if you'd like to share your maps and try out maps created by others, join my [Discord server](https://discord.gg/MFBkvqw)
+Additionally, if you'd like to share your maps and try out maps created by others, join my [Discord server](https://discord.gg/MFBkvqw).
 
 ## Future changes and updates
 
