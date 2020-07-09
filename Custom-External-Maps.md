@@ -4,7 +4,7 @@ Every map is defined by a `<map name>.map` file and an optional `<map name>.png`
 
 ## The `.map` file
 
-The `.map` file is basically a text file with a `.map` extension so you should be able to create and edit them using any text editor. The file name depicts the name of the map so make sure the file is named `<map name>.png`.
+The `.map` file is basically a text file with a `.map` extension so you should be able to create and edit them using any text editor. The file name depicts the name of the map so make sure the file is named `<map name>.map`.
 
 The `.map` file must contain lines depicting the row count of the map, the col count of the map, the start position names (optional, but recommended) and the actual map grid data. Given below is the contents of a custom external map named `Bolt` that I created:
 
