@@ -62,5 +62,5 @@ Additionally, if you'd like to share your maps and try out maps created by other
 
 ## Future changes and updates
 
- * Custom external maps are available only in splitscreen multiplayer mode in the current version. Support for them in the local multiplayer mode is planned in a future update.
+ * ~~Custom external maps are currently available only in the splitscreen multiplayer mode. Support for them in the local multiplayer mode is planned in a future update~~ (Available from version `v0.0.3-beta` onwards)
  * An in-game map editor is planned in a future release so that it's easier to create and edit map files.
