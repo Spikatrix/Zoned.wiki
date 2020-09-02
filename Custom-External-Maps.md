@@ -49,10 +49,12 @@ The map preview image should be named the same as the map file. So, for the exam
 Once you have the `.map` and optionally, the `.png` files ready, put them in the following locations for the game to pick it up:
 
  * On Android: `/storage/emulated/0/Android/data/com.cg.zoned/files/ZonedExternalMaps/`
- * On Linux: `/home/username/Zoned/ZonedExternalMaps/`
+ * On Linux: `/home/username/.zoned/ZonedExternalMaps/`
  * On Windows: `C:\Users\username\Documents\Zoned\ZonedExternalMaps\`
 
 Next, open the game, select the splitscreen game mode and you should be seeing the external map in the map selector there. The game will output the scan and parse information in the standard output stream when you enter this screen. So you can check it to see if it successfully scanned and parsed all custom external maps.
+
+(Note: In Zoned versions `v0.0.1-beta` and `v0.0.2-beta`, the location to place the files on Linux is `/home/username/Zoned/ZonedExternalMaps/`)
 
 ## Sample custom external map: Bolt
 
