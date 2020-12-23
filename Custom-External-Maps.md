@@ -52,7 +52,7 @@ Once you have the `.map` and optionally, the `.png` files ready, put them in the
  * On Linux: `/home/username/.zoned/ZonedExternalMaps/`
  * On Windows: `C:\Users\username\Documents\Zoned\ZonedExternalMaps\`
 
-Next, open the game, select the splitscreen game mode and you should be seeing the external map in the map selector there. The game will output the scan and parse information in the standard output stream when you enter this screen. So you can check it to see if it successfully scanned and parsed all custom external maps.
+Once you've done that, you should be able to see the external map in the map selector in game. The game will output the scan and parse information in the standard output stream when you enter this screen. So you can check it to see if it successfully scanned and parsed all custom external maps.
 
 (Note: In Zoned versions `v0.0.1-beta` and `v0.0.2-beta`, the location to place the files on Linux is `/home/username/Zoned/ZonedExternalMaps/`)
 
