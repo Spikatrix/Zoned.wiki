@@ -52,13 +52,13 @@ Once you have the `.map` and optionally, the `.png` files ready, put them in the
  * On Linux: `/home/username/.zoned/ZonedExternalMaps/`
  * On Windows: `C:\Users\username\Documents\Zoned\ZonedExternalMaps\`
 
-Once you've done that, you should be able to see the external map in the map selector in game. The game will output the scan and parse information in the standard output stream when you enter this screen. So you can check it to see if it successfully scanned and parsed all custom external maps.
+Once you've done that, the map will be available to play in game.
 
-(Note: In Zoned versions `v0.0.1-beta` and `v0.0.2-beta`, the location to place the files on Linux is `/home/username/Zoned/ZonedExternalMaps/`)
+<sub>Note: In Zoned versions `v0.0.1-beta` and `v0.0.2-beta`, the location to place the files on Linux is `/home/username/Zoned/ZonedExternalMaps/` </sub>
 
 ## Sample custom external map: Bolt
 
-[Click here](https://github.com/Spikatrix/Zoned/files/5730226/Bolt_map.zip) if you'd like to download the zip file containing the `.map` and `.png` files for the ["Bolt" map](https://github.com/Spikatrix/Zoned/discussions/3).
+[Click here](https://github.com/Spikatrix/Zoned/files/5730226/Bolt_map.zip) if you'd like to download the zip file containing the `.map` and `.png` files for the [Bolt map](https://github.com/Spikatrix/Zoned/discussions/3).
 
 Additionally, if you'd like to share your maps and try out maps created by others, join my [Discord server](https://discord.gg/MFBkvqw) or check out the [Discussions](https://github.com/Spikatrix/Zoned/discussions) page.
 
